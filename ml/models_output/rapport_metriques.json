@@ -1,0 +1,46 @@
+{
+  "date_generation": "2026-02-21 15:25",
+  "modele1": {
+    "nom": "Random Forest — Dataset complet",
+    "features": [
+      "city_id",
+      "month",
+      "day_of_week",
+      "saison",
+      "o3",
+      "pm10",
+      "uvi"
+    ],
+    "train_lignes": 13737,
+    "test_lignes": 959,
+    "periode_train": "2024-01-12 → 2025-12-24",
+    "periode_test": "2026-01-05 → 2026-02-21",
+    "MAE": 4.61,
+    "RMSE": 6.34,
+    "R2": 0.919
+  },
+  "modele2": {
+    "nom": "Random Forest — Dataset météo (cross-val)",
+    "features": [
+      "city_id",
+      "month",
+      "day_of_week",
+      "o3",
+      "pm10",
+      "uvi",
+      "temperature_avg",
+      "humidite_avg",
+      "vitesse_vent_avg",
+      "pression_avg",
+      "direction_vent_avg"
+    ],
+    "lignes_total": 9027,
+    "cv_folds": 4,
+    "MAE_mean": 5.89,
+    "MAE_std": 1.61,
+    "RMSE_mean": 7.8,
+    "RMSE_std": 2.38,
+    "R2_mean": 0.756,
+    "R2_std": 0.173
+  }
+}

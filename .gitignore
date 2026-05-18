@@ -1,0 +1,29 @@
+airflow/
+airflow-venv/
+dags/__pycache__/
+grafana_data/
+hdfs/
+notebooks/
+postgres_data/
+# Fichiers temporaires
+docker-compose.yml.backup
+*.backup
+
+# Corbeille et checkpoints Jupyter
+**/.Trash-0/
+**/.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Modèles ML (gros fichiers binaires)
+ml/models_output/*.pkl
+
+# Ancien notebook
+ml/eda_pm25.ipynb
+.env
+secrets/
+__pycache__/
+*.pyc
+*.pkl
+ml/.ipynb_checkpoints/
+ml/api/__pycache__/
+*.backup
